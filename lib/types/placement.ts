@@ -52,7 +52,7 @@ export interface PlacementStatistics {
   highestPackageLPA: number;
   averagePackageLPA: number;
   medianPackageLPA: number;
-  totalJobOffers: number;
+  totalJobOffers: number | null;
   recruitingCompaniesCount: number;
   salaryDistribution?: SalaryBracketDistribution;
   reportingDate: string;

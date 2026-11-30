@@ -2,6 +2,46 @@
   "success": true,
   "data": [
     {
+      "_id": "6b0a971fe26b0410bd023c36",
+      "action": "Added",
+      "companyName": "Hunger Box",
+      "details": "Added Hunger Box - Product Analyst (SLI+FTE)",
+      "updateNote": "",
+      "createdAt": "2026-11-28T08:55:59.519Z",
+      "updatedAt": "2026-11-28T08:55:59.519Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b098fa9b5c6ad4265c2c062",
+      "action": "Updated",
+      "companyName": "Nav Consulting",
+      "details": "Updated Nav Consulting placement details",
+      "updateNote": "Students placed 0->3",
+      "createdAt": "2026-11-27T14:11:53.629Z",
+      "updatedAt": "2026-11-27T14:11:53.629Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b098826d9c1931c208c3205",
+      "action": "Updated",
+      "companyName": "Freecharge",
+      "details": "Updated Freecharge placement details",
+      "updateNote": "Students placed 11-12",
+      "createdAt": "2026-11-27T13:39:50.835Z",
+      "updatedAt": "2026-11-27T13:39:50.835Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b0985018d303d70eb83a411",
+      "action": "Updated",
+      "companyName": "Provakil",
+      "details": "Updated Provakil placement details",
+      "updateNote": "Students placed 0->6 (3 Business, 3 SDE)",
+      "createdAt": "2026-11-27T13:26:25.527Z",
+      "updatedAt": "2026-11-27T13:26:25.527Z",
+      "__v": 0
+    },
+    {
       "_id": "6b05585a6904010ad706089d",
       "action": "Updated",
       "companyName": "Secure Meters",
@@ -159,46 +199,6 @@
       "updateNote": "",
       "createdAt": "2026-11-13T09:36:03.970Z",
       "updatedAt": "2026-11-13T09:36:03.970Z",
-      "__v": 0
-    },
-    {
-      "_id": "6af6d9a4bbe3a90a08fcf937",
-      "action": "Updated",
-      "companyName": "MamaEarth (Honasa)",
-      "details": "Updated MamaEarth (Honasa) placement details",
-      "updateNote": "Students placed 0->4",
-      "createdAt": "2026-11-13T09:34:28.717Z",
-      "updatedAt": "2026-11-13T09:34:28.717Z",
-      "__v": 0
-    },
-    {
-      "_id": "6af2ef1d9f8ddcf7c517b867",
-      "action": "Added",
-      "companyName": "Insync Analytics",
-      "details": "Added Insync Analytics - AI engineer (SLI+FTE)",
-      "updateNote": "",
-      "createdAt": "2026-11-10T10:17:01.631Z",
-      "updatedAt": "2026-11-10T10:17:01.631Z",
-      "__v": 0
-    },
-    {
-      "_id": "6aeda3ff35dfdae7f27f659d",
-      "action": "Updated",
-      "companyName": "Celebal Technologies",
-      "details": "Updated Celebal Technologies placement details",
-      "updateNote": "Students placed 0->5",
-      "createdAt": "2026-11-06T09:55:11.250Z",
-      "updatedAt": "2026-11-06T09:55:11.250Z",
-      "__v": 0
-    },
-    {
-      "_id": "6aeda3d536f8491eb1ec8cbd",
-      "action": "Updated",
-      "companyName": "Freecharge",
-      "details": "Updated Freecharge placement details",
-      "updateNote": "Students placed 8->9",
-      "createdAt": "2026-11-06T09:54:29.254Z",
-      "updatedAt": "2026-11-06T09:54:29.254Z",
       "__v": 0
     }
   ]

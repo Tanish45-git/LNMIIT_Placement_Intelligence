@@ -160,7 +160,7 @@ export const ReportsDownloads: React.FC<ReportsDownloadsProps> = ({
                     <td className="py-2 px-3 text-right font-bold text-emerald-600 dark:text-emerald-400">{s.placementPercentage.toFixed(2)}%</td>
                     <td className="py-2 px-3 text-right font-semibold text-orange-600 dark:text-orange-400">₹{s.averagePackageLPA.toFixed(2)} L</td>
                     <td className="py-2 px-3 text-right font-semibold text-amber-600 dark:text-amber-400">₹{s.highestPackageLPA.toFixed(2)} L</td>
-                    <td className="py-2 pl-3 text-right font-medium text-slate-700 dark:text-slate-300">{s.totalJobOffers}</td>
+                    <td className="py-2 pl-3 text-right font-medium text-slate-700 dark:text-slate-300">{s.totalJobOffers ?? 'Not published'}</td>
                   </tr>
                 );
               })}

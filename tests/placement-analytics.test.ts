@@ -31,7 +31,9 @@ describe('LNMIIT Placement Intelligence â€” Comprehensive Dataset Audits (2007â€
       expect(stat.registeredStudents).toBeLessThanOrEqual(stat.totalBatchStrength);
 
       // 3. Offers >= Placed
-      expect(stat.totalJobOffers).toBeGreaterThanOrEqual(stat.studentsPlaced);
+      if (stat.totalJobOffers !== null) {
+        expect(stat.totalJobOffers).toBeGreaterThanOrEqual(stat.studentsPlaced);
+      }
 
       // 4. Percentage is between 0 and 100
       expect(stat.placementPercentage).toBeGreaterThanOrEqual(0);
@@ -54,11 +56,12 @@ describe('LNMIIT Placement Intelligence â€” Comprehensive Dataset Audits (2007â€
     const stat2026 = INITIAL_STATISTICS.find((s) => s.graduationYear === 2026);
     expect(stat2026).toBeDefined();
     expect(stat2026?.studentsPlaced).toBeGreaterThan(0);
-    expect(stat2026?.totalJobOffers).toBeGreaterThanOrEqual(stat2026?.studentsPlaced || 0);
-    expect(stat2026?.studentsPlaced).toBe(145);
-    expect(stat2026?.recruitingCompaniesCount).toBe(61);
-    expect(stat2026?.averagePackageLPA).toBe(13.53);
-    expect(stat2026?.medianPackageLPA).toBe(11.5);
+    expect(stat2026?.totalJobOffers).toBeNull();
+    expect(stat2026?.studentsPlaced).toBe(155);
+    expect(stat2026?.placementPercentage).toBe(25.8);
+    expect(stat2026?.recruitingCompaniesCount).toBe(62);
+    expect(stat2026?.averagePackageLPA).toBe(13.52);
+    expect(stat2026?.medianPackageLPA).toBe(12);
     expect(stat2026?.verificationStatus).toBe('Secondary Source');
 
     const branch2026 = INITIAL_BRANCH_STATISTICS.filter((b) => b.graduationYear === 2026);

@@ -91,9 +91,12 @@ export const KPICards: React.FC<KPICardsProps> = ({ currentStat, previousStat })
     {
       id: 'total-job-offers',
       title: 'Total Job Offers',
-      value: currentStat.totalJobOffers.toLocaleString(),
-      prevValue: previousStat ? previousStat.totalJobOffers.toLocaleString() : undefined,
-      delta: previousStat ? currentStat.totalJobOffers - previousStat.totalJobOffers : undefined,
+      value: currentStat.totalJobOffers?.toLocaleString() ?? 'Not published',
+      prevValue: previousStat?.totalJobOffers?.toLocaleString(),
+      delta:
+        previousStat?.totalJobOffers != null && currentStat.totalJobOffers != null
+          ? currentStat.totalJobOffers - previousStat.totalJobOffers
+          : undefined,
       deltaUnit: '',
       isPositiveGood: true,
       icon: Briefcase,

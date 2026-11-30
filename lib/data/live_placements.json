@@ -1,7 +1,30 @@
 {
   "success": true,
-  "count": 68,
+  "count": 69,
   "data": [
+    {
+      "_id": "6b0a971fe26b0410bd023c34",
+      "companyName": "Hunger Box",
+      "role": "Product Analyst",
+      "type": "SLI+FTE",
+      "ctc": 13,
+      "basePay": 12,
+      "cgpa": null,
+      "stipend": 60000,
+      "studentsPlaced": 0,
+      "status": "Pending",
+      "notes": "",
+      "countSliAsPlaced": false,
+      "eligibleBranches": [
+        "CSE",
+        "ME",
+        "ECE",
+        "CCE"
+      ],
+      "createdAt": "2026-11-28T08:55:59.307Z",
+      "updatedAt": "2026-11-28T08:55:59.307Z",
+      "__v": 0
+    },
     {
       "_id": "6afff02650c78c5e7f5d3e8a",
       "companyName": "Futures First",
@@ -57,8 +80,8 @@
       "basePay": null,
       "cgpa": null,
       "stipend": 20000,
-      "studentsPlaced": 0,
-      "status": "Pending",
+      "studentsPlaced": 6,
+      "status": "Completed",
       "notes": "",
       "countSliAsPlaced": false,
       "eligibleBranches": [
@@ -68,7 +91,7 @@
         "CSE"
       ],
       "createdAt": "2026-11-20T06:57:46.232Z",
-      "updatedAt": "2026-11-20T06:57:46.232Z",
+      "updatedAt": "2026-11-27T13:26:25.273Z",
       "__v": 0
     },
     {
@@ -585,8 +608,8 @@
       "basePay": 8,
       "cgpa": 7.5,
       "stipend": 25000,
-      "studentsPlaced": 0,
-      "status": "Pending",
+      "studentsPlaced": 3,
+      "status": "Completed",
       "notes": "7.4cg cutoff",
       "countSliAsPlaced": false,
       "eligibleBranches": [
@@ -595,7 +618,7 @@
         "CSE"
       ],
       "createdAt": "2026-10-18T19:28:44.107Z",
-      "updatedAt": "2026-10-18T19:58:35.539Z",
+      "updatedAt": "2026-11-27T14:11:53.414Z",
       "__v": 0
     },
     {
@@ -895,9 +918,9 @@
       "basePay": 7,
       "cgpa": 6,
       "stipend": 25000,
-      "studentsPlaced": 11,
-      "status": "Pending",
-      "notes": "12 offers; 1 opted for other company",
+      "studentsPlaced": 12,
+      "status": "Completed",
+      "notes": "13 offers; 1 opted for other company",
       "countSliAsPlaced": false,
       "eligibleBranches": [
         "CSE",
@@ -906,7 +929,7 @@
         "ME"
       ],
       "createdAt": "2026-10-06T13:03:23.180Z",
-      "updatedAt": "2026-11-18T07:04:14.065Z",
+      "updatedAt": "2026-11-27T13:39:50.602Z",
       "__v": 0
     },
     {

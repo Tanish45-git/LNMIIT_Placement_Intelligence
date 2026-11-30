@@ -67,6 +67,9 @@ export const YearWiseRecords: React.FC<YearWiseRecordsProps> = ({ batches, stati
     return [...filteredRecords].sort((a, b) => {
       const valA = a[sortField];
       const valB = b[sortField];
+      if (valA == null && valB == null) return 0;
+      if (valA == null) return 1;
+      if (valB == null) return -1;
       if (valA < valB) return sortOrder === 'asc' ? -1 : 1;
       if (valA > valB) return sortOrder === 'asc' ? 1 : -1;
       return 0;
@@ -239,7 +242,7 @@ export const YearWiseRecords: React.FC<YearWiseRecordsProps> = ({ batches, stati
                   <td className="py-2.5 pr-4 text-slate-600 dark:text-slate-300 font-medium">Total Job Offers</td>
                   {comparedStats.map((cs) => (
                     <td key={cs.id} className="py-2.5 px-4 text-slate-700 dark:text-slate-300">
-                      {cs.totalJobOffers}
+                      {cs.totalJobOffers ?? 'Not published'}
                     </td>
                   ))}
                 </tr>
@@ -379,7 +382,7 @@ export const YearWiseRecords: React.FC<YearWiseRecordsProps> = ({ batches, stati
                       ₹{record.medianPackageLPA.toFixed(2)} L
                     </td>
                     <td className="py-3 px-3 text-right text-slate-700 dark:text-slate-300 font-medium">
-                      {record.totalJobOffers}
+                      {record.totalJobOffers ?? 'Not published'}
                     </td>
                     <td className="py-3 px-3 text-right text-slate-700 dark:text-slate-300 font-medium">
                       {record.recruitingCompaniesCount}

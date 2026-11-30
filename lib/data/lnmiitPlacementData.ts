@@ -201,19 +201,19 @@ export const INITIAL_STATISTICS: PlacementStatistics[] = [
     graduationYear: 2026,
     totalBatchStrength: 600,
     registeredStudents: 600,
-    studentsPlaced: 145,
-    placementPercentage: 24.2,
+    studentsPlaced: 155,
+    placementPercentage: 25.8,
     highestPackageLPA: 60.0,
-    averagePackageLPA: 13.53,
-    medianPackageLPA: 11.5,
-    totalJobOffers: 145,
-    recruitingCompaniesCount: 61,
-    reportingDate: '2026-11-24',
-    lastCheckedDate: '2026-11-27',
+    averagePackageLPA: 13.52,
+    medianPackageLPA: 12,
+    totalJobOffers: null,
+    recruitingCompaniesCount: 62,
+    reportingDate: '2026-11-28',
+    lastCheckedDate: '2026-11-30',
     sourceUrl: 'https://placement27.vercel.app',
     sourceType: 'Secondary Tracker',
     verificationStatus: 'Secondary Source',
-    methodologyNotes: 'Updated from placement27.vercel.app: 145 placed out of 600 students (24.2%) across 61 companies. Average/median CTC offered: ₹13.53/₹11.50 LPA; average/median CTC secured: ₹16.15/₹12.65 LPA; median base pay: ₹9.43 LPA; average/median stipend: ₹38,805.56/₹25,000 per month. 37 opportunities are completed and 31 are pending. Highest listed package remains ₹60 LPA (DE Shaw). Salary-bracket distribution is not published by this source.'
+    methodologyNotes: 'Updated from placement27.vercel.app: 155 placed out of 600 students (25.8%) across 62 companies. Average/median CTC offered: ₹13.52/₹12.00 LPA; average/median CTC secured: ₹15.52/₹12.50 LPA; median base pay: ₹9.50 LPA; average/median stipend: ₹39,190.91/₹25,000 per month. 40 opportunities are completed and 29 are pending. The source does not publish total job offers or salary-bracket distribution. Highest listed package remains ₹60 LPA (DE Shaw).'
   },
   {
     id: 'stat-2025',
@@ -2736,9 +2736,9 @@ export const INITIAL_SOURCES: PlacementSource[] = [
     sourceUrl: 'https://placement27.vercel.app',
     sourceType: 'Secondary Tracker',
     batchYear: 2026,
-    publishedDate: '2026-11-24',
-    lastCheckedDate: '2026-11-27',
-    contentHash: 'sha256-live-2026-drive-2026-11-27',
+    publishedDate: '2026-11-28',
+    lastCheckedDate: '2026-11-30',
+    contentHash: 'sha256-live-2026-drive-2026-11-30',
     verificationStatus: 'Secondary Source',
     methodologyNotes: 'Live dynamic secondary tracker feed for placements, opportunities, and rolling offer acceptance.'
   },
@@ -2795,12 +2795,12 @@ export const INITIAL_SOURCES: PlacementSource[] = [
 export const INITIAL_UPDATE_LOGS: DataUpdateLog[] = [
   {
     id: 'log-0',
-    timestamp: '2026-11-24T09:26:50Z',
+    timestamp: '2026-11-28T08:55:59Z',
     eventType: 'AUTO_SYNC_UPDATED',
     status: 'SUCCESS',
     sourceUrl: 'https://placement27.vercel.app',
-    message: '🔴 Class of 2026 (Y22) Ongoing Placement Drive active. Latest secondary-tracker snapshot: 145 students placed across 61 companies.',
-    details: { batchYear: 2026, placed: 145, opportunities: 68, completed: 37, pending: 31, highestCTC: 60 }
+    message: '🔴 Class of 2026 (Y22) Ongoing Placement Drive active. Latest secondary-tracker snapshot: 155 students placed across 62 companies.',
+    details: { batchYear: 2026, placed: 155, opportunities: 69, completed: 40, pending: 29, highestCTC: 60 }
   },
   {
     id: 'log-1',
