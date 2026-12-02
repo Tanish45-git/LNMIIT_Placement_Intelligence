@@ -2,6 +2,16 @@
   "success": true,
   "data": [
     {
+      "_id": "6b0db312001915030ca1a8fe",
+      "action": "Updated",
+      "companyName": "Capgemini",
+      "details": "Updated Capgemini placement details",
+      "updateNote": "Students placed 0->4 (7.5 bracket)",
+      "createdAt": "2026-11-30T17:32:02.071Z",
+      "updatedAt": "2026-11-30T17:32:02.071Z",
+      "__v": 0
+    },
+    {
       "_id": "6b0a971fe26b0410bd023c36",
       "action": "Added",
       "companyName": "Hunger Box",
@@ -189,16 +199,6 @@
       "updateNote": "10 offers till now",
       "createdAt": "2026-11-16T06:34:13.599Z",
       "updatedAt": "2026-11-16T06:34:13.599Z",
-      "__v": 0
-    },
-    {
-      "_id": "6af6da03ee4770640eae054b",
-      "action": "Updated",
-      "companyName": "Freecharge",
-      "details": "Updated Freecharge placement details",
-      "updateNote": "",
-      "createdAt": "2026-11-13T09:36:03.970Z",
-      "updatedAt": "2026-11-13T09:36:03.970Z",
       "__v": 0
     }
   ]

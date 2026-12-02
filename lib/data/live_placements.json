@@ -270,14 +270,14 @@
       "_id": "6aec549219a18b1c3f1b0405",
       "companyName": "Capgemini",
       "role": "SDE",
-      "type": "SLI+FTE",
+      "type": "FTE",
       "ctc": 11,
       "basePay": null,
       "cgpa": null,
       "stipend": null,
-      "studentsPlaced": 0,
-      "status": "Pending",
-      "notes": "2 brackets : 7.5 & 11 Lpa",
+      "studentsPlaced": 4,
+      "status": "Completed",
+      "notes": "2 brackets : 7.5 & 11 Lpa,\n5 offers: 1 student opted for another company.",
       "countSliAsPlaced": false,
       "eligibleBranches": [
         "ME",
@@ -286,7 +286,7 @@
         "CSE"
       ],
       "createdAt": "2026-11-05T10:04:02.314Z",
-      "updatedAt": "2026-11-05T10:04:02.314Z",
+      "updatedAt": "2026-11-30T17:32:01.838Z",
       "__v": 0
     },
     {
