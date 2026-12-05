@@ -1,24 +1,24 @@
 {
   "success": true,
   "data": {
-    "averageCTCOffered": 13.52,
-    "medianCTCOffered": 12,
-    "averageCTCSecured": 15.39,
-    "medianCTCSecured": 12.5,
-    "medianBasePay": 9.5,
-    "averageStipend": 39190.91,
-    "medianStipend": 25000,
-    "studentsPlaced": 159,
+    "averageCTCOffered": 13.26,
+    "medianCTCOffered": 11,
+    "averageCTCSecured": 15.35,
+    "medianCTCSecured": 12.57,
+    "medianBasePay": 9.18,
+    "averageStipend": 39383.93,
+    "medianStipend": 26250,
+    "studentsPlaced": 172,
     "totalStudents": 600,
-    "placementPercentage": 26.5,
-    "totalUniqueCompanies": 62,
+    "placementPercentage": 28.7,
+    "totalUniqueCompanies": 64,
     "typeBreakdown": {
       "sli": 12,
       "fte": 10,
-      "sliFte": 47
+      "sliFte": 50
     },
     "statusBreakdown": {
-      "completed": 41,
+      "completed": 44,
       "pending": 28
     }
   }

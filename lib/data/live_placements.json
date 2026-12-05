@@ -1,7 +1,73 @@
 {
   "success": true,
-  "count": 69,
+  "count": 72,
   "data": [
+    {
+      "_id": "6b1285057ea4602dea39cb38",
+      "companyName": "Havells India",
+      "role": "GET",
+      "type": "SLI+FTE",
+      "ctc": 9,
+      "basePay": 6.5,
+      "cgpa": 6.5,
+      "stipend": null,
+      "studentsPlaced": 0,
+      "status": "Pending",
+      "notes": "",
+      "countSliAsPlaced": false,
+      "eligibleBranches": [
+        "ME",
+        "ECE"
+      ],
+      "createdAt": "2026-12-04T09:16:53.020Z",
+      "updatedAt": "2026-12-04T09:16:53.020Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b11aa996aaa4241edd5e748",
+      "companyName": "Mentblue (Remote)",
+      "role": "Fullstack intern",
+      "type": "SLI+FTE",
+      "ctc": 9,
+      "basePay": 9,
+      "cgpa": null,
+      "stipend": 50000,
+      "studentsPlaced": 0,
+      "status": "Pending",
+      "notes": "Performance based ppo.",
+      "countSliAsPlaced": false,
+      "eligibleBranches": [
+        "ECE",
+        "CCE",
+        "CSE"
+      ],
+      "createdAt": "2026-12-03T17:44:57.578Z",
+      "updatedAt": "2026-12-03T17:44:57.578Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b11a9ab806984b381a66d18",
+      "companyName": "Celebal Technologies",
+      "role": "Fullstack + AI dev",
+      "type": "SLI+FTE",
+      "ctc": 7,
+      "basePay": 6,
+      "cgpa": 7,
+      "stipend": null,
+      "studentsPlaced": 0,
+      "status": "Pending",
+      "notes": "Internship (4 months): ₹10,000 per month.\nTrainee (4 months): ₹18,000 per month.\nBond : 2yrs",
+      "countSliAsPlaced": false,
+      "eligibleBranches": [
+        "CSE",
+        "CCE",
+        "ECE",
+        "ME"
+      ],
+      "createdAt": "2026-12-03T17:40:59.308Z",
+      "updatedAt": "2026-12-03T17:40:59.308Z",
+      "__v": 0
+    },
     {
       "_id": "6b0a971fe26b0410bd023c34",
       "companyName": "Hunger Box",
@@ -11,8 +77,8 @@
       "basePay": 12,
       "cgpa": null,
       "stipend": 60000,
-      "studentsPlaced": 0,
-      "status": "Pending",
+      "studentsPlaced": 2,
+      "status": "Completed",
       "notes": "",
       "countSliAsPlaced": false,
       "eligibleBranches": [
@@ -22,7 +88,7 @@
         "CCE"
       ],
       "createdAt": "2026-11-28T08:55:59.307Z",
-      "updatedAt": "2026-11-28T08:55:59.307Z",
+      "updatedAt": "2026-12-04T15:38:32.493Z",
       "__v": 0
     },
     {
@@ -34,8 +100,8 @@
       "basePay": 18.87,
       "cgpa": 5,
       "stipend": null,
-      "studentsPlaced": 0,
-      "status": "Pending",
+      "studentsPlaced": 3,
+      "status": "Completed",
       "notes": "",
       "countSliAsPlaced": false,
       "eligibleBranches": [
@@ -45,7 +111,7 @@
         "CSE"
       ],
       "createdAt": "2026-11-20T07:00:54.336Z",
-      "updatedAt": "2026-11-20T07:00:54.336Z",
+      "updatedAt": "2026-12-04T15:37:51.541Z",
       "__v": 0
     },
     {
@@ -364,9 +430,9 @@
       "basePay": 12,
       "cgpa": 7,
       "stipend": 50000,
-      "studentsPlaced": 0,
-      "status": "Pending",
-      "notes": "",
+      "studentsPlaced": 4,
+      "status": "Completed",
+      "notes": "3 DS, 1 MLOps",
       "countSliAsPlaced": false,
       "eligibleBranches": [
         "ECE",
@@ -374,7 +440,7 @@
         "CSE"
       ],
       "createdAt": "2026-11-02T08:07:47.749Z",
-      "updatedAt": "2026-11-02T08:07:47.749Z",
+      "updatedAt": "2026-12-04T07:40:52.405Z",
       "__v": 0
     },
     {
@@ -787,7 +853,7 @@
       "basePay": null,
       "cgpa": 7,
       "stipend": 20000,
-      "studentsPlaced": 0,
+      "studentsPlaced": 4,
       "status": "Pending",
       "notes": "after probation(12months): 8.5LPA",
       "countSliAsPlaced": false,
@@ -795,7 +861,7 @@
         "ME"
       ],
       "createdAt": "2026-10-12T10:09:51.535Z",
-      "updatedAt": "2026-10-12T10:09:51.535Z",
+      "updatedAt": "2026-12-04T15:39:08.784Z",
       "__v": 0
     },
     {

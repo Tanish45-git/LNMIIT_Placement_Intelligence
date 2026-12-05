@@ -2,6 +2,76 @@
   "success": true,
   "data": [
     {
+      "_id": "6b12de9c0c129118d6576772",
+      "action": "Updated",
+      "companyName": "Honda Cars",
+      "details": "Updated Honda Cars placement details",
+      "updateNote": "Students placed 0->4",
+      "createdAt": "2026-12-04T15:39:09.000Z",
+      "updatedAt": "2026-12-04T15:39:09.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b12de789373370c40606e9c",
+      "action": "Updated",
+      "companyName": "Hunger Box",
+      "details": "Updated Hunger Box placement details",
+      "updateNote": "Students placed 0->2",
+      "createdAt": "2026-12-04T15:38:32.711Z",
+      "updatedAt": "2026-12-04T15:38:32.711Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b12de4f52d5ac8cbf302836",
+      "action": "Updated",
+      "companyName": "Futures First",
+      "details": "Updated Futures First placement details",
+      "updateNote": "Students placed 0->3",
+      "createdAt": "2026-12-04T15:37:51.774Z",
+      "updatedAt": "2026-12-04T15:37:51.774Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b1285057ea4602dea39cb3a",
+      "action": "Added",
+      "companyName": "Havells India",
+      "details": "Added Havells India - GET (SLI+FTE)",
+      "updateNote": "",
+      "createdAt": "2026-12-04T09:16:53.261Z",
+      "updatedAt": "2026-12-04T09:16:53.261Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b126e8443b33df99fbb8786",
+      "action": "Updated",
+      "companyName": "EagleView",
+      "details": "Updated EagleView placement details",
+      "updateNote": "Students placed 0->4 (3 DS, 1 MLOps)",
+      "createdAt": "2026-12-04T07:40:52.640Z",
+      "updatedAt": "2026-12-04T07:40:52.640Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b11aa9a6aaa4241edd5e74b",
+      "action": "Added",
+      "companyName": "Mentblue (Remote)",
+      "details": "Added Mentblue (Remote) - Fullstack intern (SLI+FTE)",
+      "updateNote": "",
+      "createdAt": "2026-12-03T17:44:58.251Z",
+      "updatedAt": "2026-12-03T17:44:58.251Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b11a9ab806984b381a66d1a",
+      "action": "Added",
+      "companyName": "Celebal Technologies",
+      "details": "Added Celebal Technologies - Fullstack + AI dev (SLI+FTE)",
+      "updateNote": "",
+      "createdAt": "2026-12-03T17:40:59.519Z",
+      "updatedAt": "2026-12-03T17:40:59.519Z",
+      "__v": 0
+    },
+    {
       "_id": "6b0db312001915030ca1a8fe",
       "action": "Updated",
       "companyName": "Capgemini",
@@ -129,76 +199,6 @@
       "updateNote": "",
       "createdAt": "2026-11-20T06:59:37.709Z",
       "updatedAt": "2026-11-20T06:59:37.709Z",
-      "__v": 0
-    },
-    {
-      "_id": "6affef6a22645f9a8b7b6502",
-      "action": "Added",
-      "companyName": "Provakil",
-      "details": "Added Provakil - ASDE, BA (SLI+FTE)",
-      "updateNote": "",
-      "createdAt": "2026-11-20T06:57:46.457Z",
-      "updatedAt": "2026-11-20T06:57:46.457Z",
-      "__v": 0
-    },
-    {
-      "_id": "6afd4dee10924d9bc5694c01",
-      "action": "Updated",
-      "companyName": "Freecharge",
-      "details": "Updated Freecharge placement details",
-      "updateNote": "Students placed 9->11",
-      "createdAt": "2026-11-18T07:04:14.290Z",
-      "updatedAt": "2026-11-18T07:04:14.290Z",
-      "__v": 0
-    },
-    {
-      "_id": "6afc0b7af5043c19f384aebb",
-      "action": "Added",
-      "companyName": "Amity Software",
-      "details": "Added Amity Software - Software Trainee (FTE)",
-      "updateNote": "",
-      "createdAt": "2026-11-17T08:08:26.544Z",
-      "updatedAt": "2026-11-17T08:08:26.544Z",
-      "__v": 0
-    },
-    {
-      "_id": "6afc0abec0cc408f4b30d870",
-      "action": "Added",
-      "companyName": "Dash Glasses",
-      "details": "Added Dash Glasses - GTM engineer (SLI+FTE)",
-      "updateNote": "",
-      "createdAt": "2026-11-17T08:05:18.582Z",
-      "updatedAt": "2026-11-17T08:05:18.582Z",
-      "__v": 0
-    },
-    {
-      "_id": "6afc0a32f5043c19f384aeac",
-      "action": "Added",
-      "companyName": "Bot Consulting",
-      "details": "Added Bot Consulting - Associate support engineer (SLI+FTE)",
-      "updateNote": "",
-      "createdAt": "2026-11-17T08:02:58.089Z",
-      "updatedAt": "2026-11-17T08:02:58.089Z",
-      "__v": 0
-    },
-    {
-      "_id": "6afc098dc0cc408f4b30d861",
-      "action": "Updated",
-      "companyName": "Busy Infotech",
-      "details": "Updated Busy Infotech placement details",
-      "updateNote": "Student placed 4->5",
-      "createdAt": "2026-11-17T08:00:13.464Z",
-      "updatedAt": "2026-11-17T08:00:13.464Z",
-      "__v": 0
-    },
-    {
-      "_id": "6afaa3e50f26076e358a71e0",
-      "action": "Updated",
-      "companyName": "Freecharge",
-      "details": "Updated Freecharge placement details",
-      "updateNote": "10 offers till now",
-      "createdAt": "2026-11-16T06:34:13.599Z",
-      "updatedAt": "2026-11-16T06:34:13.599Z",
       "__v": 0
     }
   ]
