@@ -2,6 +2,86 @@
   "success": true,
   "data": [
     {
+      "_id": "6b1954fff591f142bb2043da",
+      "action": "Updated",
+      "companyName": "ZS Associates",
+      "details": "Updated ZS Associates placement details",
+      "updateNote": "Students placed 0->15",
+      "createdAt": "2026-12-09T13:17:51.371Z",
+      "updatedAt": "2026-12-09T13:17:51.371Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b1954741c1805aba41a5c79",
+      "action": "Updated",
+      "companyName": "Kuku Technologies",
+      "details": "Updated Kuku Technologies placement details",
+      "updateNote": "Students placed 0->3",
+      "createdAt": "2026-12-09T13:15:32.481Z",
+      "updatedAt": "2026-12-09T13:15:32.481Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b1954646ae7ac3d97d059be",
+      "action": "Updated",
+      "companyName": "Provakil",
+      "details": "Updated Provakil placement details",
+      "updateNote": "Students placed 6->8",
+      "createdAt": "2026-12-09T13:15:16.151Z",
+      "updatedAt": "2026-12-09T13:15:16.151Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b17ede762bdeeee9bff8f13",
+      "action": "Updated",
+      "companyName": "Honda Cars",
+      "details": "Updated Honda Cars placement details",
+      "updateNote": "",
+      "createdAt": "2026-12-08T11:45:43.041Z",
+      "updatedAt": "2026-12-08T11:45:43.041Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b17ebbe6ecfe549fec8d052",
+      "action": "Updated",
+      "companyName": "Motorq",
+      "details": "Updated Motorq placement details",
+      "updateNote": "",
+      "createdAt": "2026-12-08T11:36:30.218Z",
+      "updatedAt": "2026-12-08T11:36:30.218Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b17eb9b76a94b6d0f7e450d",
+      "action": "Added",
+      "companyName": "Motorq",
+      "details": "Added Motorq - Application Engineer Intern (SLI)",
+      "updateNote": "",
+      "createdAt": "2026-12-08T11:35:55.476Z",
+      "updatedAt": "2026-12-08T11:35:55.476Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b17eb3a76a94b6d0f7e44f6",
+      "action": "Added",
+      "companyName": "Park+",
+      "details": "Added Park+ - Backend, AI/ML, Product Intern (SLI)",
+      "updateNote": "",
+      "createdAt": "2026-12-08T11:34:18.894Z",
+      "updatedAt": "2026-12-08T11:34:18.894Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b17ea5f62bdeeee9bff8eda",
+      "action": "Updated",
+      "companyName": "Seagate",
+      "details": "Updated Seagate placement details",
+      "updateNote": "Students placed 0->4",
+      "createdAt": "2026-12-08T11:30:39.143Z",
+      "updatedAt": "2026-12-08T11:30:39.143Z",
+      "__v": 0
+    },
+    {
       "_id": "6b12de9c0c129118d6576772",
       "action": "Updated",
       "companyName": "Honda Cars",
@@ -119,86 +199,6 @@
       "updateNote": "Students placed 0->6 (3 Business, 3 SDE)",
       "createdAt": "2026-11-27T13:26:25.527Z",
       "updatedAt": "2026-11-27T13:26:25.527Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b05585a6904010ad706089d",
-      "action": "Updated",
-      "companyName": "Secure Meters",
-      "details": "Updated Secure Meters placement details",
-      "updateNote": "students placed 0->1",
-      "createdAt": "2026-11-24T09:26:50.760Z",
-      "updatedAt": "2026-11-24T09:26:50.760Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b0557e603fffe0b64877941",
-      "action": "Updated",
-      "companyName": "Insync Analytics",
-      "details": "Updated Insync Analytics placement details",
-      "updateNote": "students placed 0->3",
-      "createdAt": "2026-11-24T09:24:54.555Z",
-      "updatedAt": "2026-11-24T09:24:54.555Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b0557d06904010ad7060879",
-      "action": "Updated",
-      "companyName": "Insync Analytics",
-      "details": "Updated Insync Analytics placement details",
-      "updateNote": "",
-      "createdAt": "2026-11-24T09:24:32.124Z",
-      "updatedAt": "2026-11-24T09:24:32.124Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b00b30595f2b03e18e12fa5",
-      "action": "Updated",
-      "companyName": "MamaEarth (Honasa)",
-      "details": "Updated MamaEarth (Honasa) placement details",
-      "updateNote": "Students placed 4->5",
-      "createdAt": "2026-11-20T20:52:21.783Z",
-      "updatedAt": "2026-11-20T20:52:21.783Z",
-      "__v": 0
-    },
-    {
-      "_id": "6afff0c922645f9a8b7b650f",
-      "action": "Updated",
-      "companyName": "ArcelorMittal",
-      "details": "Updated ArcelorMittal placement details",
-      "updateNote": "Students placed 0->2",
-      "createdAt": "2026-11-20T07:03:37.677Z",
-      "updatedAt": "2026-11-20T07:03:37.677Z",
-      "__v": 0
-    },
-    {
-      "_id": "6afff0814f3b3775359bad1d",
-      "action": "Updated",
-      "companyName": "ArcelorMittal",
-      "details": "Updated ArcelorMittal placement details",
-      "updateNote": "",
-      "createdAt": "2026-11-20T07:02:25.499Z",
-      "updatedAt": "2026-11-20T07:02:25.499Z",
-      "__v": 0
-    },
-    {
-      "_id": "6afff02650c78c5e7f5d3e8c",
-      "action": "Added",
-      "companyName": "Futures First",
-      "details": "Added Futures First - Finance Analyst (FTE)",
-      "updateNote": "",
-      "createdAt": "2026-11-20T07:00:54.552Z",
-      "updatedAt": "2026-11-20T07:00:54.552Z",
-      "__v": 0
-    },
-    {
-      "_id": "6affefd950c78c5e7f5d3e84",
-      "action": "Added",
-      "companyName": "Kapxha dynamics",
-      "details": "Added Kapxha dynamics - R&D engineer (SLI)",
-      "updateNote": "",
-      "createdAt": "2026-11-20T06:59:37.709Z",
-      "updatedAt": "2026-11-20T06:59:37.709Z",
       "__v": 0
     }
   ]

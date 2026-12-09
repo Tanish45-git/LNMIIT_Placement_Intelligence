@@ -1,7 +1,53 @@
 {
   "success": true,
-  "count": 72,
+  "count": 74,
   "data": [
+    {
+      "_id": "6b17eb9b76a94b6d0f7e450a",
+      "companyName": "Motorq",
+      "role": "Application Engineer Intern",
+      "type": "SLI",
+      "ctc": null,
+      "basePay": 22,
+      "cgpa": null,
+      "stipend": 140000,
+      "studentsPlaced": 0,
+      "status": "Pending",
+      "notes": "performance based ppo",
+      "countSliAsPlaced": false,
+      "eligibleBranches": [
+        "ME",
+        "ECE",
+        "CCE",
+        "CSE"
+      ],
+      "createdAt": "2026-12-08T11:35:55.285Z",
+      "updatedAt": "2026-12-08T11:36:29.978Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b17eb3a76a94b6d0f7e44f4",
+      "companyName": "Park+",
+      "role": "Backend, AI/ML, Product Intern",
+      "type": "SLI",
+      "ctc": 12.5,
+      "basePay": 7.5,
+      "cgpa": 7,
+      "stipend": 25000,
+      "studentsPlaced": 0,
+      "status": "Pending",
+      "notes": "performance based PPO",
+      "countSliAsPlaced": false,
+      "eligibleBranches": [
+        "ME",
+        "ECE",
+        "CCE",
+        "CSE"
+      ],
+      "createdAt": "2026-12-08T11:34:18.658Z",
+      "updatedAt": "2026-12-08T11:34:18.658Z",
+      "__v": 0
+    },
     {
       "_id": "6b1285057ea4602dea39cb38",
       "companyName": "Havells India",
@@ -146,7 +192,7 @@
       "basePay": null,
       "cgpa": null,
       "stipend": 20000,
-      "studentsPlaced": 6,
+      "studentsPlaced": 8,
       "status": "Completed",
       "notes": "",
       "countSliAsPlaced": false,
@@ -157,7 +203,7 @@
         "CSE"
       ],
       "createdAt": "2026-11-20T06:57:46.232Z",
-      "updatedAt": "2026-11-27T13:26:25.273Z",
+      "updatedAt": "2026-12-09T13:15:15.937Z",
       "__v": 0
     },
     {
@@ -256,7 +302,7 @@
       "cgpa": 5,
       "stipend": 50000,
       "studentsPlaced": 0,
-      "status": "Pending",
+      "status": "Completed",
       "notes": "AI generalist: CGPA 5 & above,\nAI eng: CGPA 6.5 & above",
       "countSliAsPlaced": false,
       "eligibleBranches": [
@@ -266,7 +312,7 @@
         "CSE"
       ],
       "createdAt": "2026-11-06T08:10:58.160Z",
-      "updatedAt": "2026-11-06T08:10:58.160Z",
+      "updatedAt": "2026-12-09T13:15:32.247Z",
       "__v": 0
     },
     {
@@ -278,15 +324,15 @@
       "basePay": null,
       "cgpa": 7,
       "stipend": 30000,
-      "studentsPlaced": 0,
-      "status": "Pending",
+      "studentsPlaced": 4,
+      "status": "Completed",
       "notes": "performance based ppo",
-      "countSliAsPlaced": false,
+      "countSliAsPlaced": true,
       "eligibleBranches": [
         "CSE"
       ],
       "createdAt": "2026-11-06T08:09:08.270Z",
-      "updatedAt": "2026-11-06T08:09:08.270Z",
+      "updatedAt": "2026-12-08T11:30:38.892Z",
       "__v": 0
     },
     {
@@ -520,8 +566,8 @@
       "basePay": 9,
       "cgpa": 7,
       "stipend": null,
-      "studentsPlaced": 0,
-      "status": "Pending",
+      "studentsPlaced": 15,
+      "status": "Completed",
       "notes": "",
       "countSliAsPlaced": false,
       "eligibleBranches": [
@@ -530,7 +576,7 @@
         "CSE"
       ],
       "createdAt": "2026-10-22T18:10:06.771Z",
-      "updatedAt": "2026-10-22T18:11:49.137Z",
+      "updatedAt": "2026-12-09T13:17:51.129Z",
       "__v": 0
     },
     {
@@ -854,14 +900,14 @@
       "cgpa": 7,
       "stipend": 20000,
       "studentsPlaced": 4,
-      "status": "Pending",
+      "status": "Completed",
       "notes": "after probation(12months): 8.5LPA",
       "countSliAsPlaced": false,
       "eligibleBranches": [
         "ME"
       ],
       "createdAt": "2026-10-12T10:09:51.535Z",
-      "updatedAt": "2026-12-04T15:39:08.784Z",
+      "updatedAt": "2026-12-08T11:45:42.817Z",
       "__v": 0
     },
     {
