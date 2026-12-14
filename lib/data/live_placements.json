@@ -1,7 +1,119 @@
 {
   "success": true,
-  "count": 75,
+  "count": 80,
   "data": [
+    {
+      "_id": "6b1d92586a63a4b1d3a0b32c",
+      "companyName": "Kuku Technologies",
+      "role": "AI Director",
+      "type": "SLI+FTE",
+      "ctc": null,
+      "basePay": 8,
+      "cgpa": 5,
+      "stipend": 50000,
+      "studentsPlaced": 39,
+      "status": "Completed",
+      "notes": "",
+      "countSliAsPlaced": false,
+      "eligibleBranches": [
+        "ME",
+        "ECE",
+        "CCE",
+        "CSE"
+      ],
+      "createdAt": "2026-12-12T18:28:40.905Z",
+      "updatedAt": "2026-12-12T18:29:18.903Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b1d90a360f3c255e7a7badc",
+      "companyName": "Manthhan",
+      "role": "ML engg, SWE intern",
+      "type": "SLI+FTE",
+      "ctc": 7,
+      "basePay": 6,
+      "cgpa": 6,
+      "stipend": 25000,
+      "studentsPlaced": 0,
+      "status": "Pending",
+      "notes": "performance based ppo,\n12 month retention clause",
+      "countSliAsPlaced": false,
+      "eligibleBranches": [
+        "ME",
+        "ECE",
+        "CCE",
+        "CSE"
+      ],
+      "createdAt": "2026-12-12T18:21:23.713Z",
+      "updatedAt": "2026-12-12T18:21:23.713Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b1d9016b30284c46a38f33e",
+      "companyName": "MamaEarth (Honasa)",
+      "role": "Founder office intern",
+      "type": "SLI",
+      "ctc": null,
+      "basePay": null,
+      "cgpa": null,
+      "stipend": 25000,
+      "studentsPlaced": 0,
+      "status": "Pending",
+      "notes": "performance based ppo",
+      "countSliAsPlaced": false,
+      "eligibleBranches": [
+        "ME",
+        "ECE",
+        "CCE",
+        "CSE"
+      ],
+      "createdAt": "2026-12-12T18:19:02.625Z",
+      "updatedAt": "2026-12-12T18:19:02.625Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b1d8f99fc13307a873b8597",
+      "companyName": "Khayaal Entertainment pvt ltd",
+      "role": "AI engg",
+      "type": "SLI",
+      "ctc": null,
+      "basePay": null,
+      "cgpa": null,
+      "stipend": 20000,
+      "studentsPlaced": 0,
+      "status": "Pending",
+      "notes": "",
+      "countSliAsPlaced": false,
+      "eligibleBranches": [
+        "ME",
+        "ECE",
+        "CCE",
+        "CSE"
+      ],
+      "createdAt": "2026-12-12T18:16:57.198Z",
+      "updatedAt": "2026-12-12T18:16:57.198Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b1d8e04b30284c46a38f31a",
+      "companyName": "Bosch",
+      "role": "Apprentice",
+      "type": "SLI",
+      "ctc": null,
+      "basePay": null,
+      "cgpa": 6.5,
+      "stipend": 37500,
+      "studentsPlaced": 0,
+      "status": "Pending",
+      "notes": "12 months program (Graduate Apprentice)",
+      "countSliAsPlaced": false,
+      "eligibleBranches": [
+        "ME"
+      ],
+      "createdAt": "2026-12-12T18:10:12.072Z",
+      "updatedAt": "2026-12-12T18:10:12.072Z",
+      "__v": 0
+    },
     {
       "_id": "6b1a6a9ba57966ed47063dae",
       "companyName": "Hitachi energy",
@@ -785,8 +897,8 @@
       "basePay": null,
       "cgpa": 7,
       "stipend": 20000,
-      "studentsPlaced": 0,
-      "status": "Pending",
+      "studentsPlaced": 1,
+      "status": "Completed",
       "notes": "performance based ppo",
       "countSliAsPlaced": false,
       "eligibleBranches": [
@@ -794,7 +906,7 @@
         "ME"
       ],
       "createdAt": "2026-10-15T09:16:06.569Z",
-      "updatedAt": "2026-10-15T09:16:06.569Z",
+      "updatedAt": "2026-12-12T18:30:39.950Z",
       "__v": 0
     },
     {
