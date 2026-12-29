@@ -2,6 +2,116 @@
   "success": true,
   "data": [
     {
+      "_id": "6b27beb348b41079f816ac48",
+      "action": "Updated",
+      "companyName": "Khayaal Entertainment pvt ltd",
+      "details": "Updated Khayaal Entertainment pvt ltd placement details",
+      "updateNote": "Students placed 0->1",
+      "createdAt": "2026-12-20T11:40:35.865Z",
+      "updatedAt": "2026-12-20T11:40:35.865Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b24fefe0beb53e258c1c79c",
+      "action": "Updated",
+      "companyName": "Mentblue (Remote)",
+      "details": "Updated Mentblue (Remote) placement details",
+      "updateNote": "Students placed 0->1",
+      "createdAt": "2026-12-18T09:38:06.753Z",
+      "updatedAt": "2026-12-18T09:38:06.753Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b21fe159ba1d90ffc7c30d1",
+      "action": "Updated",
+      "companyName": "Illuminati Consulting",
+      "details": "Updated Illuminati Consulting placement details",
+      "updateNote": "Drive completed",
+      "createdAt": "2026-12-16T02:57:25.574Z",
+      "updatedAt": "2026-12-16T02:57:25.574Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b21fda082c94b53f14bf027",
+      "action": "Updated",
+      "companyName": "SpectovX",
+      "details": "Updated SpectovX placement details",
+      "updateNote": "Drive completed",
+      "createdAt": "2026-12-16T02:55:28.575Z",
+      "updatedAt": "2026-12-16T02:55:28.575Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b21fd92b39542427407f549",
+      "action": "Updated",
+      "companyName": "Josh Technology Group",
+      "details": "Updated Josh Technology Group placement details",
+      "updateNote": "Drive completed",
+      "createdAt": "2026-12-16T02:55:14.787Z",
+      "updatedAt": "2026-12-16T02:55:14.787Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b21fd839ba1d90ffc7c30c8",
+      "action": "Updated",
+      "companyName": "Josh Technology Group",
+      "details": "Updated Josh Technology Group placement details",
+      "updateNote": "",
+      "createdAt": "2026-12-16T02:54:59.279Z",
+      "updatedAt": "2026-12-16T02:54:59.279Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b21fd72b39542427407f541",
+      "action": "Updated",
+      "companyName": "Josh Technology Group",
+      "details": "Updated Josh Technology Group placement details",
+      "updateNote": "",
+      "createdAt": "2026-12-16T02:54:42.070Z",
+      "updatedAt": "2026-12-16T02:54:42.070Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b21fd4682c94b53f14bf01d",
+      "action": "Updated",
+      "companyName": "Amity Software",
+      "details": "Updated Amity Software placement details",
+      "updateNote": "Drive completed",
+      "createdAt": "2026-12-16T02:53:58.099Z",
+      "updatedAt": "2026-12-16T02:53:58.099Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b21fcc082c94b53f14bf016",
+      "action": "Updated",
+      "companyName": "Manthhan",
+      "details": "Updated Manthhan placement details",
+      "updateNote": "",
+      "createdAt": "2026-12-16T02:51:44.653Z",
+      "updatedAt": "2026-12-16T02:51:44.653Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b21fca39ba1d90ffc7c30bc",
+      "action": "Updated",
+      "companyName": "Manthhan",
+      "details": "Updated Manthhan placement details",
+      "updateNote": "Students placed 0->2",
+      "createdAt": "2026-12-16T02:51:15.666Z",
+      "updatedAt": "2026-12-16T02:51:15.666Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b21fc82b39542427407f536",
+      "action": "Updated",
+      "companyName": "Innovaccer",
+      "details": "Updated Innovaccer placement details",
+      "updateNote": "Students placed 11->13",
+      "createdAt": "2026-12-16T02:50:42.467Z",
+      "updatedAt": "2026-12-16T02:50:42.467Z",
+      "__v": 0
+    },
+    {
       "_id": "6b1d92d0fc13307a873b85f5",
       "action": "Updated",
       "companyName": "Hero Steels",
@@ -89,116 +199,6 @@
       "updateNote": "",
       "createdAt": "2026-12-10T09:02:19.354Z",
       "updatedAt": "2026-12-10T09:02:19.354Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b1a6a5ba57966ed47063daa",
-      "action": "Updated",
-      "companyName": "MamaEarth (Honasa)",
-      "details": "Updated MamaEarth (Honasa) placement details",
-      "updateNote": "",
-      "createdAt": "2026-12-10T09:01:15.352Z",
-      "updatedAt": "2026-12-10T09:01:15.352Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b1a6a32a57966ed47063d9f",
-      "action": "Updated",
-      "companyName": "Capgemini",
-      "details": "Updated Capgemini placement details",
-      "updateNote": "",
-      "createdAt": "2026-12-10T09:00:34.957Z",
-      "updatedAt": "2026-12-10T09:00:34.957Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b1a6a15a57966ed47063d91",
-      "action": "Updated",
-      "companyName": "Addverb",
-      "details": "Updated Addverb placement details",
-      "updateNote": "",
-      "createdAt": "2026-12-10T09:00:05.162Z",
-      "updatedAt": "2026-12-10T09:00:05.162Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b1a69f88f974ecc0694fa87",
-      "action": "Updated",
-      "companyName": "Innovaccer",
-      "details": "Updated Innovaccer placement details",
-      "updateNote": "",
-      "createdAt": "2026-12-10T08:59:36.972Z",
-      "updatedAt": "2026-12-10T08:59:36.972Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b1a69bfa57966ed47063d7b",
-      "action": "Updated",
-      "companyName": "Tech Shlok",
-      "details": "Updated Tech Shlok placement details",
-      "updateNote": "Students placed 0->1",
-      "createdAt": "2026-12-10T08:58:39.157Z",
-      "updatedAt": "2026-12-10T08:58:39.157Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b1a699fa57966ed47063d74",
-      "action": "Updated",
-      "companyName": "Kapxha dynamics",
-      "details": "Updated Kapxha dynamics placement details",
-      "updateNote": "Students placed 0->1",
-      "createdAt": "2026-12-10T08:58:07.686Z",
-      "updatedAt": "2026-12-10T08:58:07.686Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b1a5d46f15e0701fde657da",
-      "action": "Updated",
-      "companyName": "Kuku Technologies",
-      "details": "Updated Kuku Technologies placement details",
-      "updateNote": "",
-      "createdAt": "2026-12-10T08:05:26.872Z",
-      "updatedAt": "2026-12-10T08:05:26.872Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b1954fff591f142bb2043da",
-      "action": "Updated",
-      "companyName": "ZS Associates",
-      "details": "Updated ZS Associates placement details",
-      "updateNote": "Students placed 0->15",
-      "createdAt": "2026-12-09T13:17:51.371Z",
-      "updatedAt": "2026-12-09T13:17:51.371Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b1954741c1805aba41a5c79",
-      "action": "Updated",
-      "companyName": "Kuku Technologies",
-      "details": "Updated Kuku Technologies placement details",
-      "updateNote": "Students placed 0->3",
-      "createdAt": "2026-12-09T13:15:32.481Z",
-      "updatedAt": "2026-12-09T13:15:32.481Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b1954646ae7ac3d97d059be",
-      "action": "Updated",
-      "companyName": "Provakil",
-      "details": "Updated Provakil placement details",
-      "updateNote": "Students placed 6->8",
-      "createdAt": "2026-12-09T13:15:16.151Z",
-      "updatedAt": "2026-12-09T13:15:16.151Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b17ede762bdeeee9bff8f13",
-      "action": "Updated",
-      "companyName": "Honda Cars",
-      "details": "Updated Honda Cars placement details",
-      "updateNote": "",
-      "createdAt": "2026-12-08T11:45:43.041Z",
-      "updatedAt": "2026-12-08T11:45:43.041Z",
       "__v": 0
     }
   ]

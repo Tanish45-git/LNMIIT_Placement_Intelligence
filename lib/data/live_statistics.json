@@ -3,14 +3,14 @@
   "data": {
     "averageCTCOffered": 13.04,
     "medianCTCOffered": 11,
-    "averageCTCSecured": 14.59,
-    "medianCTCSecured": 12.5,
+    "averageCTCSecured": 14.3,
+    "medianCTCSecured": 12,
     "medianBasePay": 9,
     "averageStipend": 40126.98,
     "medianStipend": 25000,
-    "studentsPlaced": 234,
+    "studentsPlaced": 240,
     "totalStudents": 600,
-    "placementPercentage": 39,
+    "placementPercentage": 40,
     "totalUniqueCompanies": 70,
     "typeBreakdown": {
       "sli": 17,
@@ -18,8 +18,8 @@
       "sliFte": 52
     },
     "statusBreakdown": {
-      "completed": 52,
-      "pending": 28
+      "completed": 61,
+      "pending": 19
     }
   }
 }

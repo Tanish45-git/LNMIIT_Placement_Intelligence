@@ -57,8 +57,8 @@ describe('LNMIIT Placement Intelligence â€” Comprehensive Dataset Audits (2007â€
     expect(stat2026).toBeDefined();
     expect(stat2026?.studentsPlaced).toBeGreaterThan(0);
     expect(stat2026?.totalJobOffers).toBeNull();
-    expect(stat2026?.studentsPlaced).toBe(234);
-    expect(stat2026?.placementPercentage).toBe(39);
+    expect(stat2026?.studentsPlaced).toBe(240);
+    expect(stat2026?.placementPercentage).toBe(40);
     expect(stat2026?.recruitingCompaniesCount).toBe(70);
     expect(stat2026?.averagePackageLPA).toBe(13.04);
     expect(stat2026?.medianPackageLPA).toBe(11);
